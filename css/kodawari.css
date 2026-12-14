@@ -1,0 +1,318 @@
+@charset "utf-8";
+
+.main {
+  padding-top: 110px;
+}
+
+.main-image h1 {
+  width: 90%;
+  height: 400px;
+  font-size: 45px;
+  line-height: 1.5;
+  margin: 50px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;background-image: url(../img/kodawari-top.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  text-shadow: 
+    1px 1px 20px #e4e4e4,
+    2px 2px 20px #e4e4e4,
+    0 0 12px rgba(0, 0, 0, 0.8);
+}
+
+.ramen-read-innner {
+  width: 90%;
+  margin: 150px auto 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.ramen-read-innner img {
+  width: 100%;
+  height: auto;
+  max-width: 350px;
+}
+
+.ramen-read-innner dl {
+  text-align: center;
+}
+
+.ramen-read-innner dl dt {
+  padding: 40px 0;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.ramen-read-innner dl dd {
+  font-size: 25px;
+  line-height: 1.7;
+}
+
+.ramen-read-innner-reverse {
+  width: 90%;
+  margin: 150px auto 0;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.ramen-read-innner-reverse img {
+  width: 100%;
+  height: auto;
+  max-width: 350px;
+}
+
+.ramen-read-innner-reverse dl {
+  text-align: center;
+}
+
+.ramen-read-innner-reverse dl dt {
+  padding: 40px 0;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.ramen-read-innner-reverse dl dd {
+  font-size: 25px;
+  line-height: 1.7;
+}
+
+.kodawari-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  margin: 70px auto 0;
+}
+  
+.chasyu-text {
+  margin: 50px auto 0;
+  letter-spacing: 0.2em;
+  display: block;
+  text-align: center;
+  font-size: 25px;
+  line-height: 1.5;
+}
+  
+/* スライダー全体の枠組み */
+.kodawari-sulider {
+  position: relative;
+  width: 90%;
+  max-width: 1366px;
+  height: 400px;
+  overflow: hidden;
+  margin: 150px auto 0; 
+}
+    
+/* 3枚の画像を同じ位置に重ねる */
+.kodawari-sulider .chasyu-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  opacity: 0;
+  animation: fadeSlide 9s infinite;
+}
+    
+/* 1枚目：0秒〜3秒で表示 */
+.kodawari-sulider .chasyu-img:nth-child(1) {
+  animation-delay: 0s;
+}
+    
+/* 2枚目：3秒〜6秒で表示 */
+.kodawari-sulider .chasyu-img:nth-child(2) {
+  animation-delay: 3s;
+}
+    
+/* 3枚目：6秒〜9秒で表示 */
+.kodawari-sulider .chasyu-img:nth-child(3) {
+  animation-delay: 6s;
+}
+    
+/* フェード切り替えのアニメーション内容 */
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 1;
+  }
+  35% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.ippai-innner {
+  width: 90%;
+  margin: 200px auto;
+   
+}
+
+.ippai-innner h2 {
+  text-align: center;
+}
+
+.menu-inner {
+  width: 90%;
+  margin: 110px auto 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.menu-inner img {
+  width: 100%;
+  height: auto;
+  max-width: 350px;
+  display: block;
+  margin: 0 auto 20px auto;
+}
+
+.meinnemu {
+  text-align: center;
+}
+
+.meinnemu-link {
+  display: inline-block;
+  background-color: #a1374c;
+  color: #000;
+  margin-top: 50px;
+  padding: 15px 40px;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.meinnemu-link:hover {
+    background-color: #ffffff;
+    color: #a1374c;
+}
+
+
+
+
+.menu-inner p {
+    margin-top:  70px;
+    text-align: center;
+    background-color: #a1374c;
+    padding: 25px;
+}
+
+/* スマホ版での改行を無効にする */
+.sp-br {
+  display: none;
+}
+
+
+@media screen and (max-width: 768px){
+  .main {
+        padding-top: 60px;
+    }
+
+    /* スマホ版では改行を有効にする */
+    .sp-br {
+        display: block;
+    }
+
+    .main-image h1 {
+        font-size: 30px;
+        height: 250px;
+        text-align: center;
+    }
+
+    .ramen-read-innner {
+      max-width: 1000px;
+      display: block;
+      margin: 80px auto;
+    }
+
+    .ramen-read-innner dl dt,
+    .ramen-read-innner-reverse dl dt {
+      font-size: 26px;
+    }
+
+    .ramen-read-innner dl dd,
+    .ramen-read-innner-reverse dl dd {
+      font-size: 20px;
+    }
+
+    .ramen-read-innner-reverse {
+      display: block;
+      margin-top: 50px;
+    }
+
+
+    .ramen-read-innner img {
+      width: 90%;
+      height: auto;
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    .ramen-read-innner-reverse img {
+      width: 90%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    
+    .kodawari-inner {
+      margin: 120px auto 0;
+    }
+
+    .kodawari-sulider {
+      margin: 20px auto 0;
+    }
+
+    .chasyu-text {
+      font-size: 20px;
+      margin: 20px auto 0;
+      display: block;
+      text-align: center;
+      line-height: 1.7;
+      padding-bottom: 50px;
+    }
+
+    .kodawari-sulider {
+      height: 200px;
+    }
+
+    .ippai-innner {
+      margin: 70px auto 100px;
+    }
+
+    .ippai-innner h2 {
+      font-size: 30px;
+      line-height: 1.7;
+    }
+
+    .menu-inner {
+      max-width: 1000px;
+      display: block;
+      margin: 40px auto;
+    }
+
+    .menu-inner img {
+      width: 90%;
+      height: auto;
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    .meinnemu-link {
+      font-size: 21px;
+      margin: 20px auto 60px;
+      padding: 15px 30px;
+    }
+
+}

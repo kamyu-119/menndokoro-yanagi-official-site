@@ -1,0 +1,332 @@
+@charset "utf-8";
+
+*,
+::before,
+::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+html {
+    min-height: 100%;
+    background-color: #f0f0f0;
+}
+
+body {
+    font-family: "DFP極太楷書体", serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+    line-height: 1;
+    min-height: 100vh;
+    background-color: #E3E3E3;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ここからheader */
+
+.header {
+    background-color: #3a2b2e;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 10;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 1);
+}
+
+.header-inner {
+    max-width: 1366px;
+    height: 110px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 60px;
+    padding-right: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo {
+    display: block;
+    width: 200px;
+}
+
+.toggle-menu-button {
+    display: none;
+}
+
+.site-menu ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.site-menu ul li {
+    margin-left: 18px;
+    margin-right: 18px;
+}
+
+.site-menu ul li a {
+    color: #fff;
+    font-size: 22px;
+    padding: 10px;
+    transition:  color 0.5s ease;
+}
+
+.site-menu ul li a:hover {
+    color: #a1374c;
+}
+
+
+/* ここからmain */
+
+
+
+/* ここからfooter */
+
+.footer {
+    background-color: #3a2b2e;
+    padding: 20px;
+}
+
+.footer-inner {
+    max-width: 1366px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-logo {
+    width: 450px;
+    height: 250px;
+    margin: 0 auto;
+}
+
+.footer-site-menu ul {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-site-menu ul li {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.footer-site-menu ul li a {
+    color: #fff;
+    font-size: 25px;
+    padding: 10px;
+    transition:  color 0.5s ease;
+}
+
+.footer-site-menu ul li a:hover {
+    color: #a1374c;
+}
+
+
+.footer-sns ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-sns ul li {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.footer-sns ul li a img {
+    transition: opacity 0.5s ease;
+}
+
+.footer-sns ul li a:hover img {
+    opacity: 0.6;
+}
+
+.footer-sns ul {
+    margin: 40px auto;
+}
+
+.footer-sns img {
+    width: 70px;
+    height: 70px;
+}
+
+.footer-copy {
+    color: #fff;
+    font-size: 17px;
+    margin: 10px 10px 0;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .site-menu ul {
+        display: block;
+        text-align: center;
+    }
+
+    .site-menu li {
+        margin-top: 50px;
+        margin-bottom: 30px;
+    }
+
+    .header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 60px;
+        z-index: 10;
+    }
+
+    .header-inner {
+        padding-left: 20px;
+        padding-right: 20px;
+        height: 100%;
+        position: relative;
+    }
+
+    .header-logo {
+        width: 100%;
+        height: auto;
+        max-width: 100px;
+    }
+
+    .header-site-menu {
+        position: absolute;
+        top: 100%;
+        left: -20px;
+        right: -20px;
+        background-color: #a1374c;
+        padding-top: 30px;
+        padding-bottom: 50px;
+    }
+
+    .site-menu ul li a,
+    .footer-site-menu ul li a {
+        transition: none;
+    }
+
+    .site-menu ul li a:hover,
+    .footer-site-menu ul li a:hover {
+        color: #fff;
+    }
+
+    .toggle-menu-button {
+        display: block;
+        position: relative; /* ★ ① ボタンを基準位置にする（超重要！） */
+        width: 44px;
+        height: 34px;
+        background-color: #3a2b2e;
+        outline: none;
+        border: none;
+        cursor: pointer; /* マウスカーソルを指マークにする */
+    }
+    
+    .toggle-menu-button span,
+    .toggle-menu-button::before,
+    .toggle-menu-button::after {
+        content: "";
+        position: absolute;
+        left: 7px; /* ★ ② 左右の余白を均等にしてボタンの中央に配置 */
+        width: 30px;
+        height: 2px;
+        background-color: #ffffff;
+        transition: transform 0.3s ease, top 0.3s ease, opacity 0.3s ease;
+    }
+
+    .toggle-menu-button::before {
+        top: 10px;
+    }
+
+    .toggle-menu-button span {
+        top: 16px;
+    }
+
+    .toggle-menu-button::after {
+        top: 22px;
+    }
+
+    /* ==========================================
+       ▼ `.is-show` がついたとき（「×」に変形する＆メニューが開く）
+       ========================================== */
+    
+    .toggle-menu-button.is-show::before {
+        top: 16px;
+        transform: rotate(45deg);
+    }
+    
+    .toggle-menu-button.is-show span {
+        opacity: 0;
+    }
+    
+    .toggle-menu-button.is-show::after {
+        top: 16px;
+        transform: rotate(-45deg);
+    }
+    
+    .header-site-menu {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    
+    .header-site-menu.is-show {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    
+    .footer-logo {
+        width: 100%;
+        height: auto;
+        max-width: 250px; 
+    }
+
+    .footer-site-menu ul {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer-site-menu ul li {
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+
+    .footer-site-menu ul li a {
+        font-size: 22px;
+    }
+
+    .footer-sns img {
+        width: 100%;
+        height: auto;
+        max-width: 50px;
+    }
+}

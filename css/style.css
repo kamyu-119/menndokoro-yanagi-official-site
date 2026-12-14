@@ -1,0 +1,266 @@
+@charset "utf-8";
+
+.main {
+    padding-top: 110px;
+}
+
+.first-view {
+    height: calc(100vh - 110px);
+    background-image: url(../img/top-img.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+
+
+
+.first-view-text {
+    width: 100%;
+    max-width: 1366px;
+    color: #fff;
+    font-size: 30px;
+    font-family: "ＤＦＧ中太楷書体", serif;
+    letter-spacing: 0.4em;
+    text-align: center;
+    margin: 0 auto;
+    text-shadow: 1px 1px 8px #000;
+}
+
+.osinagaki,
+.kodawari,
+.tenpojyouhou {
+    width: 90%;
+    margin: 110px auto;
+}
+
+.osinagaki h2,
+.kodawari h2,
+.tenpojyouhou h2 {
+    text-align: center;
+}
+
+.osinagaki-inner {
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 80px auto;
+}
+
+.osinagaki-menu-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.osinagaki-menu-list img {
+    width: 100%;
+    height: auto;
+    max-width: 360px;
+    margin-bottom: 50px;
+    background-color: #3a2b2e;
+    padding: 0 15px 15px;
+    transition: transform 0.3s ease;
+}
+
+.osinagaki-menu-list img:hover {
+    transform: scale(1.05);
+}
+
+.osinagaki-menu-list p {
+    font-size: 22px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.menu-link {
+    display: inline-block;
+    background-color: #a1374c;
+    /* color: #fff; */
+    text-align: center;
+    padding: 15px 35px;
+    margin-bottom: 70px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu-link:hover {
+    background-color: #fff;
+    color: #a1374c;
+}
+
+
+
+.kodawari {
+    width: 100%;
+    background-color: #d2d2d2;
+    padding: 20px 0;
+}
+
+.kodawari h2 {
+    padding-top: 30px;
+}
+
+.kodawari-inner {
+    max-width: 1000px;
+    width: 90%;
+    height: 400px;
+    margin: 0 auto;
+    display: flex;
+    margin: 50px auto;
+    padding-top: 50px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../img/kodawari-top.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.kodawari-text {
+    text-align: center;
+    line-height: 1.7;
+    text-shadow: 
+    1px 1px 20px #d2d2d2,
+    2px 2px 20px #d2d2d2,
+    0 0 12px rgba(0, 0, 0, 0.8);
+}
+
+.kodawari-link {
+    display: inline-block;
+    text-align: center;
+    background-color: #a1374c;
+    margin-top: 50px;
+    padding: 15px 40px;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.kodawari-link:hover {
+    background-color: #ffffff;
+    color: #a1374c;
+}
+
+
+.tenpojyouhou {
+    width: 100%;
+    padding: 20px 0;
+}
+
+.tenpojyouhou-inner {
+    max-width: 1000px;
+    width: 90%;
+    height: 400px;
+    margin: 0 auto;
+    display: flex;
+    margin: 50px auto;
+    padding-top: 50px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../img/tennpo-img.jpg);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.tenpojyouhou-text {
+    text-align: center;
+    text-shadow:
+    1px 1px 20px #b1a8a6,
+    2px 2px 20px #b1a8a6,
+    0 0 12px rgba(0, 0, 0, 0.8);
+}
+
+
+/* スマホ専用リンク */
+.sp-br {
+    display: none;
+}
+
+.sp-only {
+    display: none;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .main {
+        padding-top: 60px;
+    }
+
+    .first-view {
+        height: calc(100vh - 60px);
+        background-image: url(../img/top-img-2.jpg);
+    }
+
+    .first-view-text {
+        font-size: 20px;
+        padding: 0 15px; 
+    }
+
+    /* スマホ版では改行を有効にする */
+    .sp-br {
+        display: block;
+    }
+
+    .osinagaki h2,
+    .kodawari h2,
+    .tenpojyouhou h2 {
+        font-size: 30px;
+    }
+
+    .osinagaki-inner {
+        max-width: 1000px;
+        display: block;
+        margin: 50px auto;
+    }
+
+    .osinagaki-menu-list {
+        margin-top: 30px;
+    }
+
+    .osinagaki-menu-list p {
+        line-height: 1.4;
+        margin-bottom: 35px;
+    }
+
+    .sp-only {
+        display: inline-block;
+    }
+
+    .menu-link {
+        font-size: 21px;
+        margin-top: 10px;
+        /* margin-bottom: 35px; */
+        padding: 15px 30px;
+    }
+
+    .kodawari-text p {
+        font-size: 22px;
+        font-weight: 750;
+    }
+
+    .tenpojyouhou-text p {
+        font-size: 22px;
+        font-weight: 750;
+        line-height: 1.6;
+    }
+
+    .kodawari-link {
+        font-size: 21px;
+        margin-top: 20px;
+    }
+
+    .kodawari-inner {
+        height: 250px;
+        padding-top: 10px;
+    }
+
+    .tenpojyouhou-inner {
+        height: 250px;
+        padding-top: 40px;
+    }
+    
+}

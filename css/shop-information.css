@@ -1,0 +1,168 @@
+@charset "utf-8";
+
+.main {
+    padding-top: 110px;
+}
+
+.main-image h1 {
+    width: 90%;
+    height: 400px;
+    font-size: 45px;
+    margin: 50px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;background-image: url(../img/tennpo-img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-shadow: 1px 1px 10px #b1a8a6;
+}
+
+.access {
+    width: 90%;
+    margin: 150px auto;
+}
+
+.access h2 {
+    text-align: center;
+}
+
+.access-inner {
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.access-inner dl dt {
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+.shop-name {
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.shop-item {
+    display: flex;
+    align-items: flex-start; 
+    margin-bottom: 50px;
+}
+  
+.label {
+    width: 100px;
+    flex-shrink: 0;
+    font-weight: bold;
+    white-space: nowrap;
+    line-height: 1.5;
+}
+  
+.value {
+      margin-left: 50px;
+      line-height: 1.5;
+}
+
+.info {
+    margin: 110px auto;
+}
+
+.info-inner {
+    width: 80%;
+   border: 20px solid #a1374c;
+   margin: 70px auto;
+   display: flex;flex-direction: column;
+}
+
+.info-inner ul li {
+    text-align: center;
+    margin: 80px auto;
+    letter-spacing: 0.15em;
+}
+
+.info-inner strong {
+    color: #a1374c;
+    font-size: 1.15em;
+    font-weight: 900;
+}
+
+/* スマホ版では改行を無効にする */
+.sp-br {
+    display: none;
+}
+
+@media screen and (max-width: 768px){
+    
+    .main {
+        padding-top: 60px;
+    }
+
+    /* スマホ版での改行を有効にする */
+    .sp-br {
+        display: block;
+    }
+
+    .main-image h1 {
+        font-size: 36px;
+        height: 250px;
+    }
+
+    .access {
+        margin: 110px auto;
+    }
+
+    .access h2,
+    .info h2 {
+        font-size: 32px;
+    }
+
+    .access-inner {
+        display: block;
+    }
+
+    .access-inner dl dt {
+        margin-bottom: 20px;
+    }
+
+    .access-inner iframe {
+        display: block;
+        width: 100%;
+        max-width: 600px;
+        aspect-ratio: 4 / 3;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .shop-list {
+        width: fit-content;
+        max-width: 100%;
+        margin: 40px auto 0;
+    }
+
+    .shop-name {
+        font-size: 26px;
+    }
+
+    .shop-item {
+        font-size: 20px;
+        margin: 0 auto 20px;
+    }
+
+    .value {
+        margin-left: 15px;
+        line-height: 1.5;
+    }
+
+    .info-inner {
+        width: 90%;
+        font-size: 24px;
+        border-width: 10px;
+        align-items: center;
+    }
+
+    .info-inner li {
+        margin: 50px 15px;
+        line-height: 1.5;
+    }
+
+}

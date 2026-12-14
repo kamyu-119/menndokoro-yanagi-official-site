@@ -1,0 +1,236 @@
+@charset "utf-8";
+
+.main {
+    padding-top: 110px;
+}
+
+.main-image h1 {
+    width: 90%;
+    height: 400px;
+    font-size: 45px;
+    margin: 50px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;background-image: url(../img/saido-top.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-shadow: 1px 1px 10px #b1a8a6;
+}
+
+.saide {
+    width: 90%;
+    max-width: 1366px;
+    margin: 110px auto 0;
+}
+
+.saide h2,
+.topping h2 {
+    text-align: center;
+}
+
+.saide-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 80px auto;
+}
+
+.saide-menu-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.saide-menu-list:first-child {
+    margin-right: 50px;
+}
+
+.saide-menu-list:last-child {
+    margin-left: 50px;
+}
+
+.saide-menu-list img {
+    width: 100%;
+    height: auto;
+    max-width: 350px;
+    margin-bottom: 50px;
+}
+
+.saide-menu-list dt {
+    font-size: 30px;
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.saide-menu-list dd {
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.topping {
+    width: 100%;
+    margin: 110px auto 0;
+    padding: 100px 0;
+    background-color: #d2d2d2;
+}
+
+.topping-inner {
+    width: 90%;
+    margin: 70px auto 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topping-menu-list {
+    text-align: center;
+}
+
+.topping-menu-list-inner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.topping-menu-list img {
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+    margin: 0 15px 50px;
+}
+
+.topping-text p {
+    text-align: center;
+    font-size: 23px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+.main-info {
+    width: 100%;
+    margin: 110px auto;
+}
+
+.main-info-inner {
+    width: 90%;
+    height: 400px;
+    box-sizing: border-box;
+    margin: 50px auto;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../img/main-top.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.main-info-text {
+    text-align: center;
+    line-height: 1.7;
+    font-size: 32px;
+    text-shadow: 
+    1px 1px 20px #c9c7c7,
+    2px 2px 20px #c9c7c7,
+    0 0 12px rgba(0, 0, 0, 0.8);
+}
+
+.main-info-link {
+    display: inline-block;
+    text-align: center;
+    background-color: #a1374c;
+    margin-top: 50px;
+    padding: 15px 40px;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.main-info-link:hover {
+    background-color: #ffffff;
+    color: #a1374c;
+}
+
+/* スマホ版では改行を無効にする */
+.sp-br {
+    display: none;
+}
+
+@media screen and (max-width: 768px){
+    .main {
+        padding-top: 60px;
+    }
+
+    /* スマホ版での改行を有効にする */
+    .sp-br {
+        display: block;
+    }
+
+    .main-image h1 {
+        font-size: 36px;
+        height: 250px;
+    }
+
+    .saide h2,
+    .topping h2 {
+        font-size: 32px;
+    }
+
+    .saide-inner  {
+        max-width: 1000px;
+        display: block;
+        margin: 50px auto;
+    }
+
+    .saide-menu-list img {
+        margin-top: 50px;
+        margin-bottom: 10px;
+    }
+
+    .saide-menu-list:first-child {
+        margin-right: 0;
+    }
+    
+    .saide-menu-list:last-child {
+        margin-left: 0;
+    }
+
+    .saide-menu-list dl dt {
+        font-size: 26px;
+    }
+
+    .topping-menu-list-inner {
+        display: block;
+    }
+
+    .saide-menu-list img,
+    .topping-menu-list img {
+        width: 90%;
+        margin: 20px auto 40px;
+    }
+
+    .topping-text p {
+        font-size: 20px;
+        line-height: 1.7;
+    }
+
+    .main-info-inner {
+        height: 250px;
+        padding-top: 10px;
+    }
+
+    .main-info-text p {
+        font-size: 22px;
+        font-weight: 750;
+    }
+
+    .main-info-link {
+        font-size: 21px;
+        margin-top: 20px;
+    }
+}
